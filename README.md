@@ -20,7 +20,9 @@ A collection of Python programs and practical examples covering Seaborn concepts
 - Swarmplot
 
 ### 3. Matrix Plots
-- In Progress
+- Heat Map
+- Cluster Map
+- Pivot Table Heat Map
 
 ## Libraries Used
 - Python
